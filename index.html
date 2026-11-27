@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="ابن الهيثم والخوارزمي والبتاني: ثلاثة علماء غيّروا الفيزياء والرياضيات والفلك، مع تجارب تفاعلية لكل عالم.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>var r=document.documentElement;r.className="js";try{var t=localStorage.getItem("th");if(t)r.dataset.theme=t}catch(e){}try{if(sessionStorage.getItem("in")||location.hash)r.className+=" seen"}catch(e){}</script>
+<title>علماء أضاؤوا الطريق</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@400;700&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="intro" role="dialog" aria-modal="true" aria-label="مقدمة المشروع"><div class="ib"><span class="tag">مشروع تعريفي تفاعلي</span><div class="foil" role="presentation">علماء أضاؤوا الطريق</div><p>رحلة تفاعلية مع ثلاثة من علماء الحضارة الإسلامية: ابن الهيثم الذي أسّس علم البصريات، والخوارزمي الذي وضع أسس الجبر، والبتاني الذي صحّح أرصاد الفلك. لكل عالم سيرة وإنجازات ومعرض صور وتجربتان تجرّبهما بنفسك.</p><div class="ist"><div><b>٣</b><small>علماء</small></div><div><b>٦</b><small>تجارب تفاعلية</small></div><div><b>٨–١١</b><small>القرون الميلادية</small></div></div><h2 class="oh">أصحاب المشروع</h2><p class="sup">تحت إشراف الأستاذ: <b>/</b> · [ثانوية الدكتور امحمد بوخبزة 
+] · [2026/2027]</p><div class="team"><div class="tm"><div class="av">ع</div><b>عميري عبد القادر</b><small>المبرمج</small></div><div class="tm"><div class="av">ج</div><b>جلولي معتز</b><small>الباحث</small></div><div class="tm"><div class="av">س</div><b>سحنون الياس</b><small>الباحث</small></div><div class="tm"><div class="av">ت</div><b>تيجيني أنس</b><small>الباحث</small></div></div><button id="go" type="button">ابدأ الرحلة</button><a href="#about">عن المشروع</a></div></div>
+<div id="pg" aria-hidden="true"></div>
+<button id="tg" type="button" aria-pressed="false">☀</button>
+<nav id="nav" aria-label="التنقل"></nav>
+<div id="v-home">
+<header class="hero s0"><div><span class="tag">رحلة في العصر الذهبي للعلم</span><h1 class="foil">علماء أضاؤوا الطريق</h1><p>ثلاثة علماء مسلمين غيّروا الفيزياء والرياضيات والفلك. جرّب التجربة ثم افتح صفحة كل عالم.</p></div></header>
+<div class="wrap"><section class="demo rv" aria-labelledby="dt">
+<h2 id="dt">كيف نرى الأشياء؟</h2>
+<div class="switch" role="group" aria-label="اختر النظرية">
+<button id="b1" aria-pressed="false">نظرية الإغريق</button>
+<button id="b2" aria-pressed="true">تجربة ابن الهيثم</button>
+</div>
+<svg viewBox="0 0 600 190" role="img" aria-label="رسم يوضح اتجاه الضوء بين الجسم والعين">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B87A0B"/></marker></defs>
+<circle cx="90" cy="95" r="34" fill="var(--teal)"/>
+<text x="90" y="101" text-anchor="middle" style="fill:var(--on)" font-size="18">جسم</text>
+<ellipse cx="510" cy="95" rx="44" ry="26" fill="none" stroke="var(--ink)" stroke-width="3"/>
+<circle cx="510" cy="95" r="13" fill="var(--ink)"/>
+<text x="510" y="150" text-anchor="middle" font-size="18">العين</text>
+<path id="ray" class="ray go" d="M 128 95 H 458" marker-end="url(#ar)"/>
+</svg>
+<p id="cap" aria-live="polite"></p>
+</section>
+<section class="demo rv" aria-labelledby="tt"><h2 id="tt">على خط الزمن</h2><p class="note">من القرن الثامن إلى الحادي عشر الميلادي. اضغط على أي فترة لتفتح صفحة صاحبها.</p><div id="tlh"></div></section>
+<h2 class="rv">اختر عالمًا</h2><div class="cards" id="cards"></div></div>
+</div>
+<div id="v-s" hidden>
+<div id="page"></div>
+<div class="wrap"><section class="demo rv" id="lab" aria-labelledby="lt"><h2 id="lt">مختبر الاختراعات</h2><div id="labtabs" class="switch" role="group" aria-label="اختر التجربة"></div><div id="labbody"></div></section></div>
+</div>
+<div id="v-a" hidden><header class="hero s2"><div><span class="tag">تعريف بالمشروع</span><h1 class="foil">عن المشروع</h1><p>مشروع تعريفي تفاعلي يقدّم ثلاثة من علماء الحضارة الإسلامية: ابن الهيثم في البصريات، والخوارزمي في الرياضيات، والبتاني في الفلك. لكل عالم صفحة تجمع سيرته وإنجازاته ومعرض صور وتجارب تفاعلية.</p></div></header>
+<div class="wrap"><h2 class="rv">ماذا يقدّم المشروع؟</h2><div class="grid"><article class="ach rv"><h3>سيرة وإنجازات</h3><p>معلومات منظمة عن حياة كل عالم وأهم ما قدّمه للعلم.</p></article><article class="ach rv"><h3>معرض صور</h3><p>رسوم فنية يمكن تصفحها بالسحب أو بالأزرار.</p></article><article class="ach rv"><h3>ست تجارب تفاعلية</h3><p>تجربتان لكل عالم تفهم بهما فكرته بيدك.</p></article><article class="ach rv"><h3>يعمل على الهاتف</h3><p>تصميم متجاوب بشريط تنقل سفلي وتصفح مريح باللمس.</p></article></div>
+<h2 class="rv">أصحاب المشروع</h2><p class="sup rv">تحت إشراف الأستاذ: <b>[/]</b> · [ثانوية الدكتور امحمد بوخبزة 
+] · [2026/2027]</p><div class="team"><div class="tm rv"><div class="av">ع</div><b>عميري عبد القادر</b><small>المبرمج</small></div><div class="tm rv"><div class="av">ج</div><b>جلولي معتز</b><small>الباحث</small></div><div class="tm rv"><div class="av">س</div><b>سحنون الياس</b><small>الباحث</small></div><div class="tm rv"><div class="av">ت</div><b>تيجيني أنس</b><small>الباحث</small></div></div><h2 class="rv">المراجع</h2><ul class="refs rv"><li>الزركلي، «الأعلام» (مداخل: ابن الهيثم، الخوارزمي، البتاني).</li><li>ابن النديم، «الفهرست».</li><li>ابن أبي أصيبعة، «عيون الأنباء في طبقات الأطباء».</li><li>الخوارزمي، «الكتاب المختصر في حساب الجبر والمقابلة».</li><li><bdi dir="ltr">A. I. Sabra (trans.), <i>The Optics of Ibn al-Haytham</i>, Books I–III, Warburg Institute, 1989</bdi>.</li><li><bdi dir="ltr">Roshdi Rashed (ed.), <i>Encyclopedia of the History of Arabic Science</i>, Routledge, 1996</bdi>.</li><li><bdi dir="ltr">C. A. Nallino, <i>Al-Battani sive Albatenii Opus Astronomicum</i>, Milan, 1903–1907</bdi>.</li><li><bdi dir="ltr"><i>Encyclopaedia Britannica</i></bdi> و<bdi dir="ltr"><i>Dictionary of Scientific Biography</i></bdi>: مداخل العلماء الثلاثة.</li></ul><p class="note rv">رسوم المعرض فنية تخيلية، ولا توجد صور حقيقية للعلماء.</p></div></div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>

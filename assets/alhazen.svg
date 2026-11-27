@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0 0 1280 1280">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="70%">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#030303"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0ae"/>
+      <stop offset=".22" stop-color="#d49a36"/>
+      <stop offset=".48" stop-color="#ffdf82"/>
+      <stop offset=".72" stop-color="#a96c1b"/>
+      <stop offset="1" stop-color="#ffe7a0"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8d98c" stop-opacity=".42"/>
+      <stop offset=".48" stop-color="#fff4d2" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#d89a36" stop-opacity=".3"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <rect width="1280" height="1280" fill="url(#bg)"/>
+  <circle cx="640" cy="640" r="555" fill="none" stroke="#9e6b22" stroke-width="11" opacity=".5"/>
+  <circle cx="640" cy="640" r="550" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <!-- incoming parallel light rays -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M112 515 H540" stroke="#ffdb83" stroke-width="4" filter="url(#glow)"/>
+    <path d="M112 605 H530" stroke="#ffe6a2" stroke-width="4" filter="url(#glow)"/>
+    <path d="M112 695 H540" stroke="#ffdb83" stroke-width="4" filter="url(#glow)"/>
+    <path d="M112 765 H545" stroke="#f3c66d" stroke-width="2.5" opacity=".8"/>
+    <!-- refracted rays -->
+    <path d="M704 520 L1035 640" stroke="#ffe4a0" stroke-width="4" filter="url(#glow)"/>
+    <path d="M718 605 L1035 640" stroke="#fff0bf" stroke-width="3.5" filter="url(#glow)"/>
+    <path d="M704 695 L1035 640" stroke="#ffe4a0" stroke-width="4" filter="url(#glow)"/>
+  </g>
+  <!-- convex lens -->
+  <path d="M640 350 C500 470 500 810 640 930 C780 810 780 470 640 350 Z" fill="url(#lens)" stroke="url(#gold)" stroke-width="13"/>
+  <path d="M640 375 C535 490 535 790 640 905" fill="none" stroke="#fff0c2" stroke-width="4" opacity=".65"/>
+  <path d="M640 375 C745 490 745 790 640 905" fill="none" stroke="#a96c1b" stroke-width="5" opacity=".75"/>
+  <path d="M640 385 L640 895" stroke="#f8dda0" stroke-width="2" opacity=".22"/>
+  <!-- ray entry glints -->
+  <g filter="url(#glow)" fill="#fff1c0">
+    <circle cx="286" cy="515" r="4"/><circle cx="286" cy="605" r="4"/><circle cx="286" cy="695" r="4"/>
+  </g>
+  <!-- focal point -->
+  <circle cx="1035" cy="640" r="20" fill="#ffc94e" opacity=".45" filter="url(#soft)"/>
+  <circle cx="1035" cy="640" r="8" fill="#fff6d6" filter="url(#glow)"/>
+</svg>
